@@ -1,9 +1,13 @@
 # User cases:
 
 ## Must have:
-* Create named checklist
 * Contain links to WAI guideline
 * Filter by conformance level (A, AA, AAA)
+* Auto save
+* Clear all
+
+## should have
+* Create named checklist
 * Named checklist CRUD
 * Switch between saved checklists
 
@@ -18,5 +22,4 @@
 * Import named checklist
 
 ## Extra:
-
 * Share named checklist
